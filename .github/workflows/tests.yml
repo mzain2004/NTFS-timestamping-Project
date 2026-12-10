@@ -4,8 +4,9 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        python-version: ["3.9", "3.12"]
+        python-version: ["3.11", "3.13"]
     steps:
       # actions/checkout cannot fetch commits of a SHA-256 repository, so clone directly.
       - name: Checkout
