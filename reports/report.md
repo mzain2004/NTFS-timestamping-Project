@@ -39,7 +39,7 @@ Files analysed: **58**, Timestomped: **20**, Suspicious: **1**, Clean: **37**. M
 |---|---|---|---|---|---|---|---|---|
 | MFTECmd flags (baseline: C1+C2) | 5/5 | 5/5 | 4/5 | 0/5 | 0/28 | 5/10 | 70% | 74% |
 | Combined C1-C5 (full journal) | 5/5 | 5/5 | 5/5 | 5/5 | 0/28 | 0/10 | 100% | 100% |
-| Combined (journal partly rolled over) | 5/5 | 5/5 | 5/5 | 0/5 | 0/28 | 0/10 | 75% | 100% |
-| MFT-only C1,C2,C5 (no journal) | 5/5 | 5/5 | 4/5 | 0/5 | 0/28 | 0/10 | 70% | 100% |
+| Combined-journal-rolled-over | 5/5 | 5/5 | 5/5 | 0/5 | 0/28 | 0/10 | 75% | 100% |
+| MFT-only-no-journal | 5/5 | 5/5 | 4/5 | 0/5 | 0/28 | 0/10 | 70% | 100% |
 
 True creation time recovered for 20/20 forged files.

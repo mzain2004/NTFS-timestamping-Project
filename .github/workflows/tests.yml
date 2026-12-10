@@ -7,7 +7,9 @@ jobs:
       matrix:
         python-version: ["3.9", "3.12"]
     steps:
-      - uses: actions/checkout@v4
+      # actions/checkout cannot fetch commits of a SHA-256 repository, so clone directly.
+      - name: Checkout
+        run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" .
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}

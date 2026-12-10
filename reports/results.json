@@ -1,6 +1,6 @@
 {
   "tool": "tsdetect 1.0.0",
-  "generated": "2026-12-10T20:59:09.231254+00:00",
+  "generated": "2026-12-10T21:00:22.290213+00:00",
   "timezone": "UTC+05:00",
   "case": {
     "case_name": "EVIDENCE_USB timestomping examination",
@@ -3255,7 +3255,7 @@
         "benign_marked_suspicious": 1
       },
       {
-        "name": "Combined (journal partly rolled over)",
+        "name": "Combined-journal-rolled-over",
         "per_method": {
           "M1": {
             "detected": 5,
@@ -3289,7 +3289,7 @@
         "benign_marked_suspicious": 6
       },
       {
-        "name": "MFT-only C1,C2,C5 (no journal)",
+        "name": "MFT-only-no-journal",
         "per_method": {
           "M1": {
             "detected": 5,

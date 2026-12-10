@@ -36,6 +36,14 @@ The true creation time (15 December 2026, 18:02-18:17 PKT) was recovered for **2
 which contradicts the suspect's claim that IT placed them on the drive in 2025.
 See [`docs/CASE_FINDINGS.md`](docs/CASE_FINDINGS.md) and the sample report in [`reports/`](reports/).
 
+![Detector output on the evidence volume](docs/screenshots/04_analyze.png)
+
+![HTML report](docs/screenshots/08_report_summary_timeline.png)
+
+More screenshots (evidence build, tests, single-file inspection, tunnelling, MFT-only mode, report
+evaluation) are in [`docs/screenshots/`](docs/screenshots/). The project proposal is
+[`docs/Project_Proposal.pdf`](docs/Project_Proposal.pdf).
+
 ## Quick start (Linux, macOS or Windows; Python 3.9+, no packages needed)
 
 ```bash
