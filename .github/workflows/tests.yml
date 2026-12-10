@@ -1,0 +1,19 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install pytest
+      - run: python -m pytest -v
+      - name: Demo run on the evidence image
+        run: |
+          gunzip -k evidence/EVIDENCE_USB.img.gz
+          python detect_timestomp.py analyze --image evidence/EVIDENCE_USB.img --usn evidence/extracted/UsnJrnl_J.bin --ground-truth evidence/ground_truth.csv --tz +05:00 --out reports-ci

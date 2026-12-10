@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tsdetect"
+version = "1.0.0"
+description = "NTFS timestomping detection by $MFT and USN journal correlation (CY334 Digital Forensics project)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "M. Zain" }, { name = "Ahmad Murtaza" }, { name = "Abdullah Bashir" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+tsdetect = "tsdetect.cli:main"
+
+[tool.setuptools]
+packages = ["tsdetect"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

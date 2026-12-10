@@ -1,0 +1,105 @@
+time_pkt,time_utc,action,path,method,detail
+2026-11-30 10:20:00.2425148,2026-11-30 05:20:00.2425148,mkdir,Documents,,directory created
+2026-11-30 10:20:10.0016322,2026-11-30 05:20:10.0016322,mkdir,Documents\Reports,,directory created
+2026-11-30 10:20:30.7539766,2026-11-30 05:20:30.7539766,mkdir,Design,,directory created
+2026-11-30 10:20:45.8977982,2026-11-30 05:20:45.8977982,mkdir,Design\Drawings,,directory created
+2026-11-30 10:21:01.6830446,2026-11-30 05:21:01.6830446,mkdir,Finance,,directory created
+2026-11-30 10:21:08.0939961,2026-11-30 05:21:08.0939961,mkdir,Photos,,directory created
+2026-11-30 10:21:22.0304756,2026-11-30 05:21:22.0304756,mkdir,Archive,,directory created
+2026-11-30 10:21:36.2843504,2026-11-30 05:21:36.2843504,mkdir,Tools,,directory created
+2026-11-30 10:21:50.8267787,2026-11-30 05:21:50.8267787,mkdir,Tools\PortableNotes,,directory created
+2026-11-30 10:21:59.7080843,2026-11-30 05:21:59.7080843,mkdir,Handover,,directory created
+2026-12-01 13:32:49.8266345,2026-12-01 08:32:49.8266345,create,Documents\meeting_notes_week48.docx,,"new file, 18000 bytes"
+2026-12-01 16:59:37.7591289,2026-12-01 11:59:37.7591289,create,Documents\project_plan.docx,,"new file, 600 bytes"
+2026-12-02 09:46:06.2507128,2026-12-02 04:46:06.2507128,create,Documents\todo.txt,,"new file, 52000 bytes"
+2026-12-02 10:05:41.2313441,2026-12-02 05:05:41.2313441,create,Archive\old_notes.txt,,"new file, 3000 bytes"
+2026-12-02 14:32:49.8937194,2026-12-02 09:32:49.8937194,modify,Documents\meeting_notes_week48.docx,,content edited and saved
+2026-12-03 02:05:41.7137947,2026-12-02 21:05:41.7137947,modify,Archive\old_notes.txt,,content edited and saved
+2026-12-03 11:20:07.6775473,2026-12-03 06:20:07.6775473,create,Finance\Budget_Notes.docx,,"new file, 18000 bytes"
+2026-12-03 15:20:07.6005298,2026-12-03 10:20:07.6005298,modify,Finance\Budget_Notes.docx,,content edited and saved
+2026-12-03 16:43:39.2876489,2026-12-03 11:43:39.2876489,create,Documents\Reports\status_report_nov.docx,,"new file, 600 bytes"
+2026-12-03 16:52:41.0018567,2026-12-03 11:52:41.0018567,create,Documents\Reports\status_report_dec.docx,,"new file, 3000 bytes"
+2026-12-04 09:07:27.9923981,2026-12-04 04:07:27.9923981,create,Documents\Reports\kpi_summary.xlsx,,"new file, 52000 bytes"
+2026-12-04 12:31:09.9484791,2026-12-04 07:31:09.9484791,create,Documents\policy_acknowledgement.pdf,,"new file, 600 bytes"
+2026-12-04 15:39:24.3388961,2026-12-04 10:39:24.3388961,create,Documents\vendor_contacts.xlsx,,"new file, 18000 bytes"
+2026-12-04 16:14:58.3921974,2026-12-04 11:14:58.3921974,create,Documents\training_slides.pptx,,"new file, 52000 bytes"
+2026-12-04 16:49:26.8613502,2026-12-04 11:49:26.8613502,create,Documents\readme.txt,,"new file, 3000 bytes"
+2026-12-05 02:39:24.1671812,2026-12-04 21:39:24.1671812,modify,Documents\vendor_contacts.xlsx,,content edited and saved
+2026-12-05 11:08:55.2535647,2026-12-05 06:08:55.2535647,create,Design\logo_v1.png,,"new file, 600 bytes"
+2026-12-05 12:46:00.6860983,2026-12-05 07:46:00.6860983,create,Design\logo_v2.png,,"new file, 600 bytes"
+2026-12-05 13:54:50.1215329,2026-12-05 08:54:50.1215329,create,Design\brochure_draft.pdf,,"new file, 600 bytes"
+2026-12-06 01:07:27.9018328,2026-12-05 20:07:27.9018328,modify,Documents\Reports\kpi_summary.xlsx,,content edited and saved
+2026-12-06 10:01:00.1096843,2026-12-06 05:01:00.1096843,create,Design\Drawings\floor_plan_A.dwg,,"new file, 52000 bytes"
+2026-12-07 10:07:43.4383331,2026-12-07 05:07:43.4383331,create,Design\Drawings\floor_plan_B.dwg,,"new file, 600 bytes"
+2026-12-07 13:21:33.5278200,2026-12-07 08:21:33.5278200,create,Design\colour_palette.txt,,"new file, 18000 bytes"
+2026-12-07 14:07:43.0893909,2026-12-07 09:07:43.0893909,modify,Design\Drawings\floor_plan_B.dwg,,content edited and saved
+2026-12-07 16:19:46.7099371,2026-12-07 11:19:46.7099371,create,Finance\expense_claim_nov.xlsx,,"new file, 600 bytes"
+2026-12-08 13:37:01.5568235,2026-12-08 08:37:01.5568235,create,Finance\invoice_1182.pdf,,"new file, 52000 bytes"
+2026-12-09 10:00:00.6247525,2026-12-09 05:00:00.6247525,tunnel_save,Finance\Budget_Notes.docx,,"safe-save: temp written, original deleted, temp renamed (tunnelling)"
+2026-12-09 10:17:52.3993448,2026-12-09 05:17:52.3993448,create,Finance\invoice_1183.pdf,,"new file, 600 bytes"
+2026-12-09 14:15:40.6804414,2026-12-09 09:15:40.6804414,create,Photos\team_lunch_01.jpg,,"new file, 3000 bytes"
+2026-12-09 14:30:00.4816875,2026-12-09 09:30:00.4816875,copy,Documents\Reports\annual_report_2025.pdf,,copied from another drive; source modified 2025-12-20 16:42:10.9581582 PKT kept
+2026-12-09 14:30:25.5391932,2026-12-09 09:30:25.5391932,copy,Design\brand_guidelines.pdf,,copied from another drive; source modified 2026-03-04 11:05:37.2064277 PKT kept
+2026-12-09 14:31:00.7850061,2026-12-09 09:31:00.7850061,copy,Photos\camera_IMG_2041.jpg,,copied from camera SD card (FAT32); source modified 2026-11-28 13:20:44.0000000 PKT kept
+2026-12-09 14:31:26.2280275,2026-12-09 09:31:26.2280275,copy,Documents\hr_forms.docx,,copied from another drive; source modified 2026-10-02 09:14:51.3033190 PKT kept
+2026-12-10 13:56:50.5479916,2026-12-10 08:56:50.5479916,create,Photos\team_lunch_02.jpg,,"new file, 52000 bytes"
+2026-12-10 16:04:30.3055455,2026-12-10 11:04:30.3055455,mkdir,Archive\site_photos_2025,,directory created
+2026-12-10 16:05:00.4668814,2026-12-10 11:05:00.4668814,extract,Archive\site_photos_2025\IMG_0001.jpg,,extracted from ZIP; source modified 2025-07-11 10:21:06.0000000 PKT kept
+2026-12-10 16:05:02.1502394,2026-12-10 11:05:02.1502394,extract,Archive\site_photos_2025\IMG_0002.jpg,,extracted from ZIP; source modified 2025-07-11 10:23:44.0000000 PKT kept
+2026-12-10 16:05:04.4677430,2026-12-10 11:05:04.4677430,extract,Archive\site_photos_2025\captions.txt,,extracted from ZIP; source modified 2025-07-12 08:02:18.0000000 PKT kept
+2026-12-10 16:05:06.9654540,2026-12-10 11:05:06.9654540,extract,Tools\PortableNotes\PortableNotes.exe,,portable application unpacked; source modified 2024-05-30 14:00:00.0000000 PKT kept
+2026-12-12 09:41:30.1511739,2026-12-12 04:41:30.1511739,attrib,Documents\policy_acknowledgement.pdf,,read-only attribute set
+2026-12-12 11:28:10.3316175,2026-12-12 06:28:10.3316175,create,Photos\site_visit_01.jpg,,"new file, 600 bytes"
+2026-12-12 12:11:13.5513309,2026-12-12 07:11:13.5513309,create,Photos\site_visit_02.jpg,,"new file, 600 bytes"
+2026-12-12 14:17:13.9141122,2026-12-12 09:17:13.9141122,create,Photos\site_visit_03.jpg,,"new file, 600 bytes"
+2026-12-12 15:02:11.1653677,2026-12-12 10:02:11.1653677,move,Archive\old_notes.txt,,moved to Documents\old_notes.txt
+2026-12-12 19:28:10.5428698,2026-12-12 14:28:10.5428698,modify,Photos\site_visit_01.jpg,,content edited and saved
+2026-12-13 11:47:00.2804967,2026-12-13 06:47:00.2804967,create,Archive\backup_list.txt,,"new file, 18000 bytes"
+2026-12-13 14:40:27.9412269,2026-12-13 09:40:27.9412269,create,Documents\leave_request.docx,,"new file, 3000 bytes"
+2026-12-13 16:40:27.1545284,2026-12-13 11:40:27.1545284,modify,Documents\leave_request.docx,,content edited and saved
+2026-12-14 11:15:49.4053382,2026-12-14 06:15:49.4053382,create,Documents\handbook_extract.pdf,,"new file, 600 bytes"
+2026-12-14 11:47:00.7860136,2026-12-14 06:47:00.7860136,modify,Archive\backup_list.txt,,content edited and saved
+2026-12-14 12:53:47.4612492,2026-12-14 07:53:47.4612492,create,Documents\phone_list.txt,,"new file, 600 bytes"
+2026-12-15 18:02:00.4474125,2026-12-15 13:02:00.4474125,copy,Finance\Q4_Salary_Sheet.xlsx,,copied from company laptop; source modified 2026-12-13 13:50:48.7642700 PKT kept
+2026-12-15 18:02:32.0868483,2026-12-15 13:02:32.0868483,copy,Design\Drawings\product_x_cad_rev7.dwg,,copied from company laptop; source modified 2026-12-13 10:34:18.5454377 PKT kept
+2026-12-15 18:03:11.9170829,2026-12-15 13:03:11.9170829,copy,Design\Drawings\product_x_cad_rev8.dwg,,copied from company laptop; source modified 2026-12-09 14:59:50.6368588 PKT kept
+2026-12-15 18:03:59.9937489,2026-12-15 13:03:59.9937489,copy,Design\product_x_spec.docx,,copied from company laptop; source modified 2026-12-14 09:01:22.9756128 PKT kept
+2026-12-15 18:05:06.9522005,2026-12-15 13:05:06.9522005,copy,Design\product_x_bom.xlsx,,copied from company laptop; source modified 2026-12-05 15:42:05.8185717 PKT kept
+2026-12-15 18:05:47.7484246,2026-12-15 13:05:47.7484246,copy,Design\product_x_render.png,,copied from company laptop; source modified 2026-12-08 13:53:33.0668407 PKT kept
+2026-12-15 18:06:10.6644201,2026-12-15 13:06:10.6644201,copy,Design\supplier_pricing.xlsx,,copied from company laptop; source modified 2026-12-13 17:56:47.4065752 PKT kept
+2026-12-15 18:06:43.9290494,2026-12-15 13:06:43.9290494,copy,Design\product_y_concept.pdf,,copied from company laptop; source modified 2026-12-13 09:23:43.4611721 PKT kept
+2026-12-15 18:07:27.9521812,2026-12-15 13:07:27.9521812,copy,Design\product_y_spec.docx,,copied from company laptop; source modified 2026-12-09 19:00:40.3383150 PKT kept
+2026-12-15 18:08:30.2288443,2026-12-15 13:08:30.2288443,copy,Finance\pricing_model_2027.xlsx,,copied from company laptop; source modified 2026-12-04 12:49:11.3852792 PKT kept
+2026-12-15 18:08:50.9489954,2026-12-15 13:08:50.9489954,copy,Finance\client_list_full.xlsx,,copied from company laptop; source modified 2026-12-10 15:50:16.8724182 PKT kept
+2026-12-15 18:09:58.4689562,2026-12-15 13:09:58.4689562,copy,Design\Drawings\assembly_jig.dwg,,copied from company laptop; source modified 2026-12-13 12:11:42.9300639 PKT kept
+2026-12-15 18:10:45.3600859,2026-12-15 13:10:45.3600859,copy,Design\tooling_notes.docx,,copied from company laptop; source modified 2026-12-08 13:07:53.6154242 PKT kept
+2026-12-15 18:11:54.7253751,2026-12-15 13:11:54.7253751,copy,Design\patent_draft.docx,,copied from company laptop; source modified 2026-12-05 18:57:10.9830113 PKT kept
+2026-12-15 18:12:48.6777649,2026-12-15 13:12:48.6777649,copy,Finance\bonus_plan_2027.xlsx,,copied from company laptop; source modified 2026-12-03 10:38:46.8434725 PKT kept
+2026-12-15 18:13:49.6951537,2026-12-15 13:13:49.6951537,copy,Finance\board_minutes_dec.docx,,copied from company laptop; source modified 2026-12-08 13:15:37.6487042 PKT kept
+2026-12-15 18:14:51.0920811,2026-12-15 13:14:51.0920811,copy,Design\product_z_roadmap.pptx,,copied from company laptop; source modified 2026-12-06 11:54:57.9178861 PKT kept
+2026-12-15 18:15:36.0637320,2026-12-15 13:15:36.0637320,copy,Design\Drawings\mould_design.dwg,,copied from company laptop; source modified 2026-12-11 12:54:19.9293548 PKT kept
+2026-12-15 18:15:59.6970861,2026-12-15 13:15:59.6970861,copy,Finance\salary_bands_2027.xlsx,,copied from company laptop; source modified 2026-12-05 10:48:38.6314502 PKT kept
+2026-12-15 18:16:43.4607716,2026-12-15 13:16:43.4607716,copy,Handover\design_review_notes.docx,,copied from company laptop; source modified 2026-12-10 18:23:20.2693662 PKT kept
+2026-12-15 18:41:00.2669015,2026-12-15 13:41:00.2669015,stomp,Finance\Q4_Salary_Sheet.xlsx,M4,M4 set claimed time 2025-09-03 10:12:44.6086088 PKT
+2026-12-15 18:41:59.2099119,2026-12-15 13:41:59.2099119,stomp,Design\Drawings\product_x_cad_rev7.dwg,M1,M1 set claimed time 2025-08-14 09:30:00.0000000 PKT
+2026-12-15 18:43:36.7463847,2026-12-15 13:43:36.7463847,stomp,Design\Drawings\product_x_cad_rev8.dwg,M1,M1 set claimed time 2025-08-14 09:45:00.0000000 PKT
+2026-12-15 18:45:15.7892589,2026-12-15 13:45:15.7892589,stomp,Design\product_x_spec.docx,M1,M1 set claimed time 2025-08-20 11:00:00.0000000 PKT
+2026-12-15 18:46:04.2570503,2026-12-15 13:46:04.2570503,stomp,Design\product_x_bom.xlsx,M1,M1 set claimed time 2025-08-21 15:10:00.0000000 PKT
+2026-12-15 18:47:11.8280257,2026-12-15 13:47:11.8280257,stomp,Design\product_x_render.png,M1,M1 set claimed time 2025-08-22 16:20:00.0000000 PKT
+2026-12-15 18:49:00.6142561,2026-12-15 13:49:00.6142561,stomp,Design\supplier_pricing.xlsx,M2,M2 set claimed time 2025-09-10 10:00:00.0000000 PKT
+2026-12-15 18:50:11.5829365,2026-12-15 13:50:11.5829365,move,Design\product_x_render.png,,moved to Archive\product_x_render.png
+2026-12-15 18:50:21.6746089,2026-12-15 13:50:21.6746089,stomp,Design\product_y_concept.pdf,M2,M2 set claimed time 2025-09-11 12:30:00.0000000 PKT
+2026-12-15 18:51:27.2174747,2026-12-15 13:51:27.2174747,stomp,Design\product_y_spec.docx,M2,M2 set claimed time 2025-09-12 14:15:00.0000000 PKT
+2026-12-15 18:53:07.8906913,2026-12-15 13:53:07.8906913,stomp,Finance\pricing_model_2027.xlsx,M2,M2 set claimed time 2025-09-15 09:05:00.0000000 PKT
+2026-12-15 18:54:27.9395066,2026-12-15 13:54:27.9395066,move,Design\product_y_spec.docx,,moved to Handover\product_y_spec.docx
+2026-12-15 18:55:02.7897647,2026-12-15 13:55:02.7897647,stomp,Finance\client_list_full.xlsx,M2,M2 set claimed time 2025-09-16 13:40:00.0000000 PKT
+2026-12-15 18:55:47.5340971,2026-12-15 13:55:47.5340971,stomp,Design\Drawings\assembly_jig.dwg,M3,M3 set claimed time 2025-10-01 10:11:12.4003725 PKT
+2026-12-15 18:57:08.2444757,2026-12-15 13:57:08.2444757,stomp,Design\tooling_notes.docx,M3,M3 set claimed time 2025-10-02 11:22:33.1612273 PKT
+2026-12-15 18:58:20.3299115,2026-12-15 13:58:20.3299115,stomp,Design\patent_draft.docx,M3,M3 set claimed time 2025-10-03 12:33:44.2690360 PKT
+2026-12-15 18:59:25.6067272,2026-12-15 13:59:25.6067272,stomp,Finance\bonus_plan_2027.xlsx,M3,M3 set claimed time 2025-10-06 09:44:55.2412774 PKT
+2026-12-15 19:00:34.8797529,2026-12-15 14:00:34.8797529,stomp,Finance\board_minutes_dec.docx,M3,M3 set claimed time 2025-10-07 15:55:06.6668096 PKT
+2026-12-15 19:01:20.6958480,2026-12-15 14:01:20.6958480,move,Design\patent_draft.docx,,moved to Archive\patent_draft.docx
+2026-12-15 19:01:36.4024402,2026-12-15 14:01:36.4024402,stomp,Design\product_z_roadmap.pptx,M4,M4 set claimed time 2025-08-28 09:17:23.7980228 PKT
+2026-12-15 19:03:35.6459170,2026-12-15 14:03:35.6459170,stomp,Design\Drawings\mould_design.dwg,M4,M4 set claimed time 2025-08-29 14:48:51.0230336 PKT
+2026-12-15 19:05:15.4719056,2026-12-15 14:05:15.4719056,stomp,Finance\salary_bands_2027.xlsx,M4,M4 set claimed time 2025-09-04 16:03:19.2058483 PKT
+2026-12-15 19:07:00.4636191,2026-12-15 14:07:00.4636191,stomp,Handover\design_review_notes.docx,M4,M4 set claimed time 2025-09-05 11:39:07.9113951 PKT

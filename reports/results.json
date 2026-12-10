@@ -1,0 +1,3327 @@
+{
+  "tool": "tsdetect 1.0.0",
+  "generated": "2026-12-10T20:59:09.231254+00:00",
+  "timezone": "UTC+05:00",
+  "case": {
+    "case_name": "EVIDENCE_USB timestomping examination",
+    "case_number": "DF-CY334-2026-01",
+    "examiner": "M. Zain, Ahmad Murtaza, Abdullah Bashir",
+    "evidence": "evidence/EVIDENCE_USB.img",
+    "evidence_hashes": {
+      "md5": "0e0d90dee0a07eeeef48ba9c10786117",
+      "sha1": "fcba552601a659713550b4de16570443621d2f48",
+      "sha256": "dcc857d293f9d603f94d2f1fa8fe2210bc37870bb6014783e124ecf40e41e799"
+    },
+    "volume": {
+      "Volume label": "EVIDENCE_USB",
+      "Volume serial": "3C07A14662679A90",
+      "Cluster size": "4096 bytes",
+      "Volume size": "48.0 MiB",
+      "MFT records": 133
+    },
+    "sources": {
+      "USN journal": "evidence/extracted/UsnJrnl_J.bin"
+    }
+  },
+  "summary": {
+    "files": 58,
+    "Timestomped": 20,
+    "Suspicious": 1,
+    "Clean": 37,
+    "baseline_flagged": 19,
+    "journal_records": 302,
+    "journal_available": true
+  },
+  "results": [
+    {
+      "entry": 74,
+      "sequence": 1,
+      "path": ".\\Documents\\meeting_notes_week48.docx",
+      "size": 18490,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-01 13:32:49.8266345",
+        "modified": "2026-12-02 14:32:49.8937194",
+        "mft_changed": "2026-12-02 14:32:49.8937194",
+        "accessed": "2026-12-02 14:32:49.8937194"
+      },
+      "fn": {
+        "created": "2026-12-01 13:32:49.8266345",
+        "modified": "2026-12-01 13:32:49.8266345",
+        "mft_changed": "2026-12-01 13:32:49.8266345",
+        "accessed": "2026-12-01 13:32:49.8266345"
+      },
+      "journal_created": "2026-12-01 13:32:49.8266345",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-01 13:32:49.8266345",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "meeting_notes_week48.docx"
+          ]
+        },
+        {
+          "start": "2026-12-02 14:32:49.8937194",
+          "reasons": "DataOverwrite|DataExtend|Close",
+          "names": [
+            "meeting_notes_week48.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 75,
+      "sequence": 1,
+      "path": ".\\Documents\\project_plan.docx",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-01 16:59:37.7591289",
+        "modified": "2026-12-01 16:59:37.7591289",
+        "mft_changed": "2026-12-01 16:59:37.7591289",
+        "accessed": "2026-12-01 16:59:37.7591289"
+      },
+      "fn": {
+        "created": "2026-12-01 16:59:37.7591289",
+        "modified": "2026-12-01 16:59:37.7591289",
+        "mft_changed": "2026-12-01 16:59:37.7591289",
+        "accessed": "2026-12-01 16:59:37.7591289"
+      },
+      "journal_created": "2026-12-01 16:59:37.7591289",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-01 16:59:37.7591289",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "project_plan.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 76,
+      "sequence": 1,
+      "path": ".\\Documents\\todo.txt",
+      "size": 52000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-02 09:46:06.2507128",
+        "modified": "2026-12-02 09:46:06.2507128",
+        "mft_changed": "2026-12-02 09:46:06.2507128",
+        "accessed": "2026-12-02 09:46:06.2507128"
+      },
+      "fn": {
+        "created": "2026-12-02 09:46:06.2507128",
+        "modified": "2026-12-02 09:46:06.2507128",
+        "mft_changed": "2026-12-02 09:46:06.2507128",
+        "accessed": "2026-12-02 09:46:06.2507128"
+      },
+      "journal_created": "2026-12-02 09:46:06.2507128",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-02 09:46:06.2507128",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "todo.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 77,
+      "sequence": 1,
+      "path": ".\\Documents\\old_notes.txt",
+      "size": 3490,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-02 10:05:41.2313441",
+        "modified": "2026-12-03 02:05:41.7137947",
+        "mft_changed": "2026-12-12 15:02:11.1653677",
+        "accessed": "2026-12-03 02:05:41.7137947"
+      },
+      "fn": {
+        "created": "2026-12-02 10:05:41.2313441",
+        "modified": "2026-12-03 02:05:41.7137947",
+        "mft_changed": "2026-12-12 15:02:11.1653677",
+        "accessed": "2026-12-03 02:05:41.7137947"
+      },
+      "journal_created": "2026-12-02 10:05:41.2313441",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-02 10:05:41.2313441",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "old_notes.txt"
+          ]
+        },
+        {
+          "start": "2026-12-03 02:05:41.7137947",
+          "reasons": "DataOverwrite|DataExtend|Close",
+          "names": [
+            "old_notes.txt"
+          ]
+        },
+        {
+          "start": "2026-12-12 15:02:11.1653677",
+          "reasons": "RenameOldName|RenameNewName|Close",
+          "names": [
+            "old_notes.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 78,
+      "sequence": 2,
+      "path": ".\\Photos\\site_visit_02.jpg",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-12 12:11:13.5513309",
+        "modified": "2026-12-12 12:11:13.5513309",
+        "mft_changed": "2026-12-12 12:11:13.5513309",
+        "accessed": "2026-12-12 12:11:13.5513309"
+      },
+      "fn": {
+        "created": "2026-12-12 12:11:13.5513309",
+        "modified": "2026-12-12 12:11:13.5513309",
+        "mft_changed": "2026-12-12 12:11:13.5513309",
+        "accessed": "2026-12-12 12:11:13.5513309"
+      },
+      "journal_created": "2026-12-12 12:11:13.5513309",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-12 12:11:13.5513309",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "site_visit_02.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 79,
+      "sequence": 1,
+      "path": ".\\Documents\\Reports\\status_report_nov.docx",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-03 16:43:39.2876489",
+        "modified": "2026-12-03 16:43:39.2876489",
+        "mft_changed": "2026-12-03 16:43:39.2876489",
+        "accessed": "2026-12-03 16:43:39.2876489"
+      },
+      "fn": {
+        "created": "2026-12-03 16:43:39.2876489",
+        "modified": "2026-12-03 16:43:39.2876489",
+        "mft_changed": "2026-12-03 16:43:39.2876489",
+        "accessed": "2026-12-03 16:43:39.2876489"
+      },
+      "journal_created": "2026-12-03 16:43:39.2876489",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-03 16:43:39.2876489",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "status_report_nov.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 80,
+      "sequence": 1,
+      "path": ".\\Documents\\Reports\\status_report_dec.docx",
+      "size": 3000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-03 16:52:41.0018567",
+        "modified": "2026-12-03 16:52:41.0018567",
+        "mft_changed": "2026-12-03 16:52:41.0018567",
+        "accessed": "2026-12-03 16:52:41.0018567"
+      },
+      "fn": {
+        "created": "2026-12-03 16:52:41.0018567",
+        "modified": "2026-12-03 16:52:41.0018567",
+        "mft_changed": "2026-12-03 16:52:41.0018567",
+        "accessed": "2026-12-03 16:52:41.0018567"
+      },
+      "journal_created": "2026-12-03 16:52:41.0018567",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-03 16:52:41.0018567",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "status_report_dec.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 81,
+      "sequence": 1,
+      "path": ".\\Documents\\Reports\\kpi_summary.xlsx",
+      "size": 52490,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-04 09:07:27.9923981",
+        "modified": "2026-12-06 01:07:27.9018328",
+        "mft_changed": "2026-12-06 01:07:27.9018328",
+        "accessed": "2026-12-06 01:07:27.9018328"
+      },
+      "fn": {
+        "created": "2026-12-04 09:07:27.9923981",
+        "modified": "2026-12-04 09:07:27.9923981",
+        "mft_changed": "2026-12-04 09:07:27.9923981",
+        "accessed": "2026-12-04 09:07:27.9923981"
+      },
+      "journal_created": "2026-12-04 09:07:27.9923981",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-04 09:07:27.9923981",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "kpi_summary.xlsx"
+          ]
+        },
+        {
+          "start": "2026-12-06 01:07:27.9018328",
+          "reasons": "DataOverwrite|DataExtend|Close",
+          "names": [
+            "kpi_summary.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 82,
+      "sequence": 1,
+      "path": ".\\Documents\\policy_acknowledgement.pdf",
+      "size": 600,
+      "verdict": "Suspicious",
+      "score": 25,
+      "checks_fired": [
+        "C3"
+      ],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-04 12:31:09.9484791",
+        "modified": "2026-12-04 12:31:09.9484791",
+        "mft_changed": "2026-12-12 09:41:30.1511739",
+        "accessed": "2026-12-04 12:31:09.9484791"
+      },
+      "fn": {
+        "created": "2026-12-04 12:31:09.9484791",
+        "modified": "2026-12-04 12:31:09.9484791",
+        "mft_changed": "2026-12-04 12:31:09.9484791",
+        "accessed": "2026-12-04 12:31:09.9484791"
+      },
+      "journal_created": "2026-12-04 12:31:09.9484791",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-12 09:41:30.1511739",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-04 12:31:09.9484791",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "policy_acknowledgement.pdf"
+          ]
+        },
+        {
+          "start": "2026-12-12 09:41:30.1511739",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "policy_acknowledgement.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 83,
+      "sequence": 1,
+      "path": ".\\Documents\\vendor_contacts.xlsx",
+      "size": 18490,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-04 15:39:24.3388961",
+        "modified": "2026-12-05 02:39:24.1671812",
+        "mft_changed": "2026-12-05 02:39:24.1671812",
+        "accessed": "2026-12-05 02:39:24.1671812"
+      },
+      "fn": {
+        "created": "2026-12-04 15:39:24.3388961",
+        "modified": "2026-12-04 15:39:24.3388961",
+        "mft_changed": "2026-12-04 15:39:24.3388961",
+        "accessed": "2026-12-04 15:39:24.3388961"
+      },
+      "journal_created": "2026-12-04 15:39:24.3388961",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-04 15:39:24.3388961",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "vendor_contacts.xlsx"
+          ]
+        },
+        {
+          "start": "2026-12-05 02:39:24.1671812",
+          "reasons": "DataOverwrite|DataExtend|Close",
+          "names": [
+            "vendor_contacts.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 84,
+      "sequence": 1,
+      "path": ".\\Documents\\training_slides.pptx",
+      "size": 52000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-04 16:14:58.3921974",
+        "modified": "2026-12-04 16:14:58.3921974",
+        "mft_changed": "2026-12-04 16:14:58.3921974",
+        "accessed": "2026-12-04 16:14:58.3921974"
+      },
+      "fn": {
+        "created": "2026-12-04 16:14:58.3921974",
+        "modified": "2026-12-04 16:14:58.3921974",
+        "mft_changed": "2026-12-04 16:14:58.3921974",
+        "accessed": "2026-12-04 16:14:58.3921974"
+      },
+      "journal_created": "2026-12-04 16:14:58.3921974",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-04 16:14:58.3921974",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "training_slides.pptx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 85,
+      "sequence": 1,
+      "path": ".\\Documents\\readme.txt",
+      "size": 3000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-04 16:49:26.8613502",
+        "modified": "2026-12-04 16:49:26.8613502",
+        "mft_changed": "2026-12-04 16:49:26.8613502",
+        "accessed": "2026-12-04 16:49:26.8613502"
+      },
+      "fn": {
+        "created": "2026-12-04 16:49:26.8613502",
+        "modified": "2026-12-04 16:49:26.8613502",
+        "mft_changed": "2026-12-04 16:49:26.8613502",
+        "accessed": "2026-12-04 16:49:26.8613502"
+      },
+      "journal_created": "2026-12-04 16:49:26.8613502",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-04 16:49:26.8613502",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "readme.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 86,
+      "sequence": 1,
+      "path": ".\\Design\\logo_v1.png",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-05 11:08:55.2535647",
+        "modified": "2026-12-05 11:08:55.2535647",
+        "mft_changed": "2026-12-05 11:08:55.2535647",
+        "accessed": "2026-12-05 11:08:55.2535647"
+      },
+      "fn": {
+        "created": "2026-12-05 11:08:55.2535647",
+        "modified": "2026-12-05 11:08:55.2535647",
+        "mft_changed": "2026-12-05 11:08:55.2535647",
+        "accessed": "2026-12-05 11:08:55.2535647"
+      },
+      "journal_created": "2026-12-05 11:08:55.2535647",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-05 11:08:55.2535647",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "logo_v1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 87,
+      "sequence": 1,
+      "path": ".\\Design\\logo_v2.png",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-05 12:46:00.6860983",
+        "modified": "2026-12-05 12:46:00.6860983",
+        "mft_changed": "2026-12-05 12:46:00.6860983",
+        "accessed": "2026-12-05 12:46:00.6860983"
+      },
+      "fn": {
+        "created": "2026-12-05 12:46:00.6860983",
+        "modified": "2026-12-05 12:46:00.6860983",
+        "mft_changed": "2026-12-05 12:46:00.6860983",
+        "accessed": "2026-12-05 12:46:00.6860983"
+      },
+      "journal_created": "2026-12-05 12:46:00.6860983",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-05 12:46:00.6860983",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "logo_v2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 88,
+      "sequence": 1,
+      "path": ".\\Design\\brochure_draft.pdf",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-05 13:54:50.1215329",
+        "modified": "2026-12-05 13:54:50.1215329",
+        "mft_changed": "2026-12-05 13:54:50.1215329",
+        "accessed": "2026-12-05 13:54:50.1215329"
+      },
+      "fn": {
+        "created": "2026-12-05 13:54:50.1215329",
+        "modified": "2026-12-05 13:54:50.1215329",
+        "mft_changed": "2026-12-05 13:54:50.1215329",
+        "accessed": "2026-12-05 13:54:50.1215329"
+      },
+      "journal_created": "2026-12-05 13:54:50.1215329",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-05 13:54:50.1215329",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "brochure_draft.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 89,
+      "sequence": 1,
+      "path": ".\\Design\\Drawings\\floor_plan_A.dwg",
+      "size": 52000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-06 10:01:00.1096843",
+        "modified": "2026-12-06 10:01:00.1096843",
+        "mft_changed": "2026-12-06 10:01:00.1096843",
+        "accessed": "2026-12-06 10:01:00.1096843"
+      },
+      "fn": {
+        "created": "2026-12-06 10:01:00.1096843",
+        "modified": "2026-12-06 10:01:00.1096843",
+        "mft_changed": "2026-12-06 10:01:00.1096843",
+        "accessed": "2026-12-06 10:01:00.1096843"
+      },
+      "journal_created": "2026-12-06 10:01:00.1096843",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-06 10:01:00.1096843",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "floor_plan_A.dwg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 90,
+      "sequence": 1,
+      "path": ".\\Design\\Drawings\\floor_plan_B.dwg",
+      "size": 1090,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-07 10:07:43.4383331",
+        "modified": "2026-12-07 14:07:43.0893909",
+        "mft_changed": "2026-12-07 14:07:43.0893909",
+        "accessed": "2026-12-07 14:07:43.0893909"
+      },
+      "fn": {
+        "created": "2026-12-07 10:07:43.4383331",
+        "modified": "2026-12-07 10:07:43.4383331",
+        "mft_changed": "2026-12-07 10:07:43.4383331",
+        "accessed": "2026-12-07 10:07:43.4383331"
+      },
+      "journal_created": "2026-12-07 10:07:43.4383331",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-07 10:07:43.4383331",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "floor_plan_B.dwg"
+          ]
+        },
+        {
+          "start": "2026-12-07 14:07:43.0893909",
+          "reasons": "DataOverwrite|DataExtend|Close",
+          "names": [
+            "floor_plan_B.dwg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 91,
+      "sequence": 1,
+      "path": ".\\Design\\colour_palette.txt",
+      "size": 18000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-07 13:21:33.5278200",
+        "modified": "2026-12-07 13:21:33.5278200",
+        "mft_changed": "2026-12-07 13:21:33.5278200",
+        "accessed": "2026-12-07 13:21:33.5278200"
+      },
+      "fn": {
+        "created": "2026-12-07 13:21:33.5278200",
+        "modified": "2026-12-07 13:21:33.5278200",
+        "mft_changed": "2026-12-07 13:21:33.5278200",
+        "accessed": "2026-12-07 13:21:33.5278200"
+      },
+      "journal_created": "2026-12-07 13:21:33.5278200",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-07 13:21:33.5278200",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "colour_palette.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 92,
+      "sequence": 1,
+      "path": ".\\Finance\\expense_claim_nov.xlsx",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-07 16:19:46.7099371",
+        "modified": "2026-12-07 16:19:46.7099371",
+        "mft_changed": "2026-12-07 16:19:46.7099371",
+        "accessed": "2026-12-07 16:19:46.7099371"
+      },
+      "fn": {
+        "created": "2026-12-07 16:19:46.7099371",
+        "modified": "2026-12-07 16:19:46.7099371",
+        "mft_changed": "2026-12-07 16:19:46.7099371",
+        "accessed": "2026-12-07 16:19:46.7099371"
+      },
+      "journal_created": "2026-12-07 16:19:46.7099371",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-07 16:19:46.7099371",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "expense_claim_nov.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 93,
+      "sequence": 1,
+      "path": ".\\Finance\\invoice_1182.pdf",
+      "size": 52000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-08 13:37:01.5568235",
+        "modified": "2026-12-08 13:37:01.5568235",
+        "mft_changed": "2026-12-08 13:37:01.5568235",
+        "accessed": "2026-12-08 13:37:01.5568235"
+      },
+      "fn": {
+        "created": "2026-12-08 13:37:01.5568235",
+        "modified": "2026-12-08 13:37:01.5568235",
+        "mft_changed": "2026-12-08 13:37:01.5568235",
+        "accessed": "2026-12-08 13:37:01.5568235"
+      },
+      "journal_created": "2026-12-08 13:37:01.5568235",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-08 13:37:01.5568235",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "invoice_1182.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 94,
+      "sequence": 1,
+      "path": ".\\Finance\\Budget_Notes.docx",
+      "size": 21000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-03 11:20:07.6775473",
+        "modified": "2026-12-09 10:00:00.6247525",
+        "mft_changed": "2026-12-09 10:00:01.8247525",
+        "accessed": "2026-12-09 10:00:01.8247525"
+      },
+      "fn": {
+        "created": "2026-12-03 11:20:07.6775473",
+        "modified": "2026-12-09 10:00:00.6247525",
+        "mft_changed": "2026-12-09 10:00:01.8247525",
+        "accessed": "2026-12-09 10:00:01.8247525"
+      },
+      "journal_created": "2026-12-09 10:00:00.6247525",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2026-12-03 11:20:07.6775473 is 5.9d before the journal FileCreate at 2026-12-09 10:00:00.6247525",
+          "explained": true,
+          "explanation": "filename tunnelling: 'Budget_Notes.docx' was removed from the same folder at 2026-12-09 10:00:01.6247525 just before this file took the name"
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 10 earlier-allocated MFT entries (e.g. #84 born 2026-12-04 16:14:58.3921974)",
+          "explained": true,
+          "explanation": "filename tunnelling: 'Budget_Notes.docx' was removed from the same folder at 2026-12-09 10:00:01.6247525 just before this file took the name"
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-09 10:00:00.6247525",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "~WRL0001.tmp"
+          ]
+        },
+        {
+          "start": "2026-12-09 10:00:01.8247525",
+          "reasons": "RenameOldName|RenameNewName|Close",
+          "names": [
+            "~WRL0001.tmp",
+            "Budget_Notes.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 95,
+      "sequence": 1,
+      "path": ".\\Finance\\invoice_1183.pdf",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-09 10:17:52.3993448",
+        "modified": "2026-12-09 10:17:52.3993448",
+        "mft_changed": "2026-12-09 10:17:52.3993448",
+        "accessed": "2026-12-09 10:17:52.3993448"
+      },
+      "fn": {
+        "created": "2026-12-09 10:17:52.3993448",
+        "modified": "2026-12-09 10:17:52.3993448",
+        "mft_changed": "2026-12-09 10:17:52.3993448",
+        "accessed": "2026-12-09 10:17:52.3993448"
+      },
+      "journal_created": "2026-12-09 10:17:52.3993448",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-09 10:17:52.3993448",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "invoice_1183.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 96,
+      "sequence": 1,
+      "path": ".\\Photos\\team_lunch_01.jpg",
+      "size": 3000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-09 14:15:40.6804414",
+        "modified": "2026-12-09 14:15:40.6804414",
+        "mft_changed": "2026-12-09 14:15:40.6804414",
+        "accessed": "2026-12-09 14:15:40.6804414"
+      },
+      "fn": {
+        "created": "2026-12-09 14:15:40.6804414",
+        "modified": "2026-12-09 14:15:40.6804414",
+        "mft_changed": "2026-12-09 14:15:40.6804414",
+        "accessed": "2026-12-09 14:15:40.6804414"
+      },
+      "journal_created": "2026-12-09 14:15:40.6804414",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-09 14:15:40.6804414",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "team_lunch_01.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 97,
+      "sequence": 1,
+      "path": ".\\Documents\\Reports\\annual_report_2025.pdf",
+      "size": 30000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-09 14:30:00.4816875",
+        "modified": "2025-12-20 16:42:10.9581582",
+        "mft_changed": "2026-12-09 14:30:00.5216875",
+        "accessed": "2026-12-09 14:30:00.5216875"
+      },
+      "fn": {
+        "created": "2026-12-09 14:30:00.4816875",
+        "modified": "2026-12-09 14:30:00.4816875",
+        "mft_changed": "2026-12-09 14:30:00.4816875",
+        "accessed": "2026-12-09 14:30:00.4816875"
+      },
+      "journal_created": "2026-12-09 14:30:00.4816875",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-09 14:30:00.4816875",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "annual_report_2025.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 98,
+      "sequence": 1,
+      "path": ".\\Design\\brand_guidelines.pdf",
+      "size": 30000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-09 14:30:25.5391932",
+        "modified": "2026-03-04 11:05:37.2064277",
+        "mft_changed": "2026-12-09 14:30:25.5791932",
+        "accessed": "2026-12-09 14:30:25.5791932"
+      },
+      "fn": {
+        "created": "2026-12-09 14:30:25.5391932",
+        "modified": "2026-12-09 14:30:25.5391932",
+        "mft_changed": "2026-12-09 14:30:25.5391932",
+        "accessed": "2026-12-09 14:30:25.5391932"
+      },
+      "journal_created": "2026-12-09 14:30:25.5391932",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-09 14:30:25.5391932",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "brand_guidelines.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 99,
+      "sequence": 1,
+      "path": ".\\Photos\\camera_IMG_2041.jpg",
+      "size": 120000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2026-12-09 14:31:00.7850061",
+        "modified": "2026-11-28 13:20:44.0000000",
+        "mft_changed": "2026-12-09 14:31:00.8250061",
+        "accessed": "2026-12-09 14:31:00.8250061"
+      },
+      "fn": {
+        "created": "2026-12-09 14:31:00.7850061",
+        "modified": "2026-12-09 14:31:00.7850061",
+        "mft_changed": "2026-12-09 14:31:00.7850061",
+        "accessed": "2026-12-09 14:31:00.7850061"
+      },
+      "journal_created": "2026-12-09 14:31:00.7850061",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Modified has .0000000 sub-seconds",
+          "explained": true,
+          "explanation": "Modified time was copied from the source while the file was being written (copy / archive extraction), see journal creation session"
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-09 14:31:00.7850061",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "camera_IMG_2041.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 100,
+      "sequence": 1,
+      "path": ".\\Documents\\hr_forms.docx",
+      "size": 30000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-09 14:31:26.2280275",
+        "modified": "2026-10-02 09:14:51.3033190",
+        "mft_changed": "2026-12-09 14:31:26.2680275",
+        "accessed": "2026-12-09 14:31:26.2680275"
+      },
+      "fn": {
+        "created": "2026-12-09 14:31:26.2280275",
+        "modified": "2026-12-09 14:31:26.2280275",
+        "mft_changed": "2026-12-09 14:31:26.2280275",
+        "accessed": "2026-12-09 14:31:26.2280275"
+      },
+      "journal_created": "2026-12-09 14:31:26.2280275",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-09 14:31:26.2280275",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "hr_forms.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 101,
+      "sequence": 1,
+      "path": ".\\Photos\\team_lunch_02.jpg",
+      "size": 52000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-10 13:56:50.5479916",
+        "modified": "2026-12-10 13:56:50.5479916",
+        "mft_changed": "2026-12-10 13:56:50.5479916",
+        "accessed": "2026-12-10 13:56:50.5479916"
+      },
+      "fn": {
+        "created": "2026-12-10 13:56:50.5479916",
+        "modified": "2026-12-10 13:56:50.5479916",
+        "mft_changed": "2026-12-10 13:56:50.5479916",
+        "accessed": "2026-12-10 13:56:50.5479916"
+      },
+      "journal_created": "2026-12-10 13:56:50.5479916",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-10 13:56:50.5479916",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "team_lunch_02.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 103,
+      "sequence": 1,
+      "path": ".\\Archive\\site_photos_2025\\IMG_0001.jpg",
+      "size": 25000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2026-12-10 16:05:00.4668814",
+        "modified": "2025-07-11 10:21:06.0000000",
+        "mft_changed": "2026-12-10 16:05:00.5068814",
+        "accessed": "2026-12-10 16:05:00.5068814"
+      },
+      "fn": {
+        "created": "2026-12-10 16:05:00.4668814",
+        "modified": "2026-12-10 16:05:00.4668814",
+        "mft_changed": "2026-12-10 16:05:00.4668814",
+        "accessed": "2026-12-10 16:05:00.4668814"
+      },
+      "journal_created": "2026-12-10 16:05:00.4668814",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Modified has .0000000 sub-seconds",
+          "explained": true,
+          "explanation": "Modified time was copied from the source while the file was being written (copy / archive extraction), see journal creation session"
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-10 16:05:00.4668814",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "IMG_0001.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 104,
+      "sequence": 1,
+      "path": ".\\Archive\\site_photos_2025\\IMG_0002.jpg",
+      "size": 25000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2026-12-10 16:05:02.1502394",
+        "modified": "2025-07-11 10:23:44.0000000",
+        "mft_changed": "2026-12-10 16:05:02.1902394",
+        "accessed": "2026-12-10 16:05:02.1902394"
+      },
+      "fn": {
+        "created": "2026-12-10 16:05:02.1502394",
+        "modified": "2026-12-10 16:05:02.1502394",
+        "mft_changed": "2026-12-10 16:05:02.1502394",
+        "accessed": "2026-12-10 16:05:02.1502394"
+      },
+      "journal_created": "2026-12-10 16:05:02.1502394",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Modified has .0000000 sub-seconds",
+          "explained": true,
+          "explanation": "Modified time was copied from the source while the file was being written (copy / archive extraction), see journal creation session"
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-10 16:05:02.1502394",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "IMG_0002.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 105,
+      "sequence": 1,
+      "path": ".\\Archive\\site_photos_2025\\captions.txt",
+      "size": 90000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2026-12-10 16:05:04.4677430",
+        "modified": "2025-07-12 08:02:18.0000000",
+        "mft_changed": "2026-12-10 16:05:04.5077430",
+        "accessed": "2026-12-10 16:05:04.5077430"
+      },
+      "fn": {
+        "created": "2026-12-10 16:05:04.4677430",
+        "modified": "2026-12-10 16:05:04.4677430",
+        "mft_changed": "2026-12-10 16:05:04.4677430",
+        "accessed": "2026-12-10 16:05:04.4677430"
+      },
+      "journal_created": "2026-12-10 16:05:04.4677430",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Modified has .0000000 sub-seconds",
+          "explained": true,
+          "explanation": "Modified time was copied from the source while the file was being written (copy / archive extraction), see journal creation session"
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-10 16:05:04.4677430",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "captions.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 106,
+      "sequence": 1,
+      "path": ".\\Tools\\PortableNotes\\PortableNotes.exe",
+      "size": 25000,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2026-12-10 16:05:06.9654540",
+        "modified": "2024-05-30 14:00:00.0000000",
+        "mft_changed": "2026-12-10 16:05:07.0054540",
+        "accessed": "2026-12-10 16:05:07.0054540"
+      },
+      "fn": {
+        "created": "2026-12-10 16:05:06.9654540",
+        "modified": "2026-12-10 16:05:06.9654540",
+        "mft_changed": "2026-12-10 16:05:06.9654540",
+        "accessed": "2026-12-10 16:05:06.9654540"
+      },
+      "journal_created": "2026-12-10 16:05:06.9654540",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Modified has .0000000 sub-seconds",
+          "explained": true,
+          "explanation": "Modified time was copied from the source while the file was being written (copy / archive extraction), see journal creation session"
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-10 16:05:06.9654540",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "PortableNotes.exe"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 107,
+      "sequence": 1,
+      "path": ".\\Photos\\site_visit_01.jpg",
+      "size": 1090,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-12 11:28:10.3316175",
+        "modified": "2026-12-12 19:28:10.5428698",
+        "mft_changed": "2026-12-12 19:28:10.5428698",
+        "accessed": "2026-12-12 19:28:10.5428698"
+      },
+      "fn": {
+        "created": "2026-12-12 11:28:10.3316175",
+        "modified": "2026-12-12 11:28:10.3316175",
+        "mft_changed": "2026-12-12 11:28:10.3316175",
+        "accessed": "2026-12-12 11:28:10.3316175"
+      },
+      "journal_created": "2026-12-12 11:28:10.3316175",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-12 11:28:10.3316175",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "site_visit_01.jpg"
+          ]
+        },
+        {
+          "start": "2026-12-12 19:28:10.5428698",
+          "reasons": "DataOverwrite|DataExtend|Close",
+          "names": [
+            "site_visit_01.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 108,
+      "sequence": 1,
+      "path": ".\\Photos\\site_visit_03.jpg",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-12 14:17:13.9141122",
+        "modified": "2026-12-12 14:17:13.9141122",
+        "mft_changed": "2026-12-12 14:17:13.9141122",
+        "accessed": "2026-12-12 14:17:13.9141122"
+      },
+      "fn": {
+        "created": "2026-12-12 14:17:13.9141122",
+        "modified": "2026-12-12 14:17:13.9141122",
+        "mft_changed": "2026-12-12 14:17:13.9141122",
+        "accessed": "2026-12-12 14:17:13.9141122"
+      },
+      "journal_created": "2026-12-12 14:17:13.9141122",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-12 14:17:13.9141122",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "site_visit_03.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 109,
+      "sequence": 1,
+      "path": ".\\Archive\\backup_list.txt",
+      "size": 18490,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-13 11:47:00.2804967",
+        "modified": "2026-12-14 11:47:00.7860136",
+        "mft_changed": "2026-12-14 11:47:00.7860136",
+        "accessed": "2026-12-14 11:47:00.7860136"
+      },
+      "fn": {
+        "created": "2026-12-13 11:47:00.2804967",
+        "modified": "2026-12-13 11:47:00.2804967",
+        "mft_changed": "2026-12-13 11:47:00.2804967",
+        "accessed": "2026-12-13 11:47:00.2804967"
+      },
+      "journal_created": "2026-12-13 11:47:00.2804967",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-13 11:47:00.2804967",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "backup_list.txt"
+          ]
+        },
+        {
+          "start": "2026-12-14 11:47:00.7860136",
+          "reasons": "DataOverwrite|DataExtend|Close",
+          "names": [
+            "backup_list.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 110,
+      "sequence": 1,
+      "path": ".\\Documents\\leave_request.docx",
+      "size": 3490,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-13 14:40:27.9412269",
+        "modified": "2026-12-13 16:40:27.1545284",
+        "mft_changed": "2026-12-13 16:40:27.1545284",
+        "accessed": "2026-12-13 16:40:27.1545284"
+      },
+      "fn": {
+        "created": "2026-12-13 14:40:27.9412269",
+        "modified": "2026-12-13 14:40:27.9412269",
+        "mft_changed": "2026-12-13 14:40:27.9412269",
+        "accessed": "2026-12-13 14:40:27.9412269"
+      },
+      "journal_created": "2026-12-13 14:40:27.9412269",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-13 14:40:27.9412269",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "leave_request.docx"
+          ]
+        },
+        {
+          "start": "2026-12-13 16:40:27.1545284",
+          "reasons": "DataOverwrite|DataExtend|Close",
+          "names": [
+            "leave_request.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 111,
+      "sequence": 1,
+      "path": ".\\Documents\\handbook_extract.pdf",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-14 11:15:49.4053382",
+        "modified": "2026-12-14 11:15:49.4053382",
+        "mft_changed": "2026-12-14 11:15:49.4053382",
+        "accessed": "2026-12-14 11:15:49.4053382"
+      },
+      "fn": {
+        "created": "2026-12-14 11:15:49.4053382",
+        "modified": "2026-12-14 11:15:49.4053382",
+        "mft_changed": "2026-12-14 11:15:49.4053382",
+        "accessed": "2026-12-14 11:15:49.4053382"
+      },
+      "journal_created": "2026-12-14 11:15:49.4053382",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-14 11:15:49.4053382",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "handbook_extract.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 112,
+      "sequence": 1,
+      "path": ".\\Documents\\phone_list.txt",
+      "size": 600,
+      "verdict": "Clean",
+      "score": 0,
+      "checks_fired": [],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2026-12-14 12:53:47.4612492",
+        "modified": "2026-12-14 12:53:47.4612492",
+        "mft_changed": "2026-12-14 12:53:47.4612492",
+        "accessed": "2026-12-14 12:53:47.4612492"
+      },
+      "fn": {
+        "created": "2026-12-14 12:53:47.4612492",
+        "modified": "2026-12-14 12:53:47.4612492",
+        "mft_changed": "2026-12-14 12:53:47.4612492",
+        "accessed": "2026-12-14 12:53:47.4612492"
+      },
+      "journal_created": "2026-12-14 12:53:47.4612492",
+      "recovered_created": "",
+      "recovered_source": "",
+      "findings": [],
+      "journal_sessions": [
+        {
+          "start": "2026-12-14 12:53:47.4612492",
+          "reasons": "DataExtend|FileCreate|Close",
+          "names": [
+            "phone_list.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 113,
+      "sequence": 1,
+      "path": ".\\Finance\\Q4_Salary_Sheet.xlsx",
+      "size": 600000,
+      "verdict": "Timestomped",
+      "score": 85,
+      "checks_fired": [
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2025-09-03 10:12:44.6086088",
+        "modified": "2025-09-03 10:12:44.6086088",
+        "mft_changed": "2025-09-03 10:12:44.6086088",
+        "accessed": "2025-09-03 10:12:44.6086088"
+      },
+      "fn": {
+        "created": "2025-09-03 10:12:44.6086088",
+        "modified": "2025-09-03 10:12:44.6086088",
+        "mft_changed": "2025-09-03 10:12:44.6086088",
+        "accessed": "2025-09-03 10:12:44.6086088"
+      },
+      "journal_created": "2026-12-15 18:02:00.4474125",
+      "recovered_created": "2026-12-15 18:02:00.4474125",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-03 10:12:44.6086088 is 468.3d before the journal FileCreate at 2026-12-15 18:02:00.4474125",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 10 earlier-allocated MFT entries (e.g. #103 born 2026-12-10 16:05:00.4668814)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:02:00.4474125",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "Q4_Salary_Sheet.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 114,
+      "sequence": 1,
+      "path": ".\\Design\\Drawings\\product_x_cad_rev7.dwg",
+      "size": 600000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN",
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-08-14 09:30:00.0000000",
+        "modified": "2025-08-14 09:30:00.0000000",
+        "mft_changed": "2026-12-15 18:41:59.2099119",
+        "accessed": "2025-08-14 09:30:00.0000000"
+      },
+      "fn": {
+        "created": "2026-12-15 18:02:32.0868483",
+        "modified": "2026-12-15 18:02:32.0868483",
+        "mft_changed": "2026-12-15 18:02:32.0868483",
+        "accessed": "2026-12-15 18:02:32.0868483"
+      },
+      "journal_created": "2026-12-15 18:02:32.0868483",
+      "recovered_created": "2026-12-15 18:02:32.0868483",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-14 09:30:00.0000000 is 488.4d earlier than $FN born 2026-12-15 18:02:32.0868483",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:41:59.2099119",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-14 09:30:00.0000000 is 488.4d before the journal FileCreate at 2026-12-15 18:02:32.0868483",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 10 earlier-allocated MFT entries (e.g. #104 born 2026-12-10 16:05:02.1502394)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:02:32.0868483",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "product_x_cad_rev7.dwg"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:41:59.2099119",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "product_x_cad_rev7.dwg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 115,
+      "sequence": 1,
+      "path": ".\\Design\\Drawings\\product_x_cad_rev8.dwg",
+      "size": 160000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN",
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-08-14 09:45:00.0000000",
+        "modified": "2025-08-14 09:45:00.0000000",
+        "mft_changed": "2026-12-15 18:43:36.7463847",
+        "accessed": "2025-08-14 09:45:00.0000000"
+      },
+      "fn": {
+        "created": "2026-12-15 18:03:11.9170829",
+        "modified": "2026-12-15 18:03:11.9170829",
+        "mft_changed": "2026-12-15 18:03:11.9170829",
+        "accessed": "2026-12-15 18:03:11.9170829"
+      },
+      "journal_created": "2026-12-15 18:03:11.9170829",
+      "recovered_created": "2026-12-15 18:03:11.9170829",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-14 09:45:00.0000000 is 488.3d earlier than $FN born 2026-12-15 18:03:11.9170829",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:43:36.7463847",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-14 09:45:00.0000000 is 488.3d before the journal FileCreate at 2026-12-15 18:03:11.9170829",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 10 earlier-allocated MFT entries (e.g. #105 born 2026-12-10 16:05:04.4677430)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:03:11.9170829",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "product_x_cad_rev8.dwg"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:43:36.7463847",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "product_x_cad_rev8.dwg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 116,
+      "sequence": 1,
+      "path": ".\\Design\\product_x_spec.docx",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN",
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-08-20 11:00:00.0000000",
+        "modified": "2025-08-20 11:00:00.0000000",
+        "mft_changed": "2026-12-15 18:45:15.7892589",
+        "accessed": "2025-08-20 11:00:00.0000000"
+      },
+      "fn": {
+        "created": "2026-12-15 18:03:59.9937489",
+        "modified": "2026-12-15 18:03:59.9937489",
+        "mft_changed": "2026-12-15 18:03:59.9937489",
+        "accessed": "2026-12-15 18:03:59.9937489"
+      },
+      "journal_created": "2026-12-15 18:03:59.9937489",
+      "recovered_created": "2026-12-15 18:03:59.9937489",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-20 11:00:00.0000000 is 482.3d earlier than $FN born 2026-12-15 18:03:59.9937489",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:45:15.7892589",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-20 11:00:00.0000000 is 482.3d before the journal FileCreate at 2026-12-15 18:03:59.9937489",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 10 earlier-allocated MFT entries (e.g. #106 born 2026-12-10 16:05:06.9654540)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:03:59.9937489",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "product_x_spec.docx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:45:15.7892589",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "product_x_spec.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 117,
+      "sequence": 1,
+      "path": ".\\Design\\product_x_bom.xlsx",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN",
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-08-21 15:10:00.0000000",
+        "modified": "2025-08-21 15:10:00.0000000",
+        "mft_changed": "2026-12-15 18:46:04.2570503",
+        "accessed": "2025-08-21 15:10:00.0000000"
+      },
+      "fn": {
+        "created": "2026-12-15 18:05:06.9522005",
+        "modified": "2026-12-15 18:05:06.9522005",
+        "mft_changed": "2026-12-15 18:05:06.9522005",
+        "accessed": "2026-12-15 18:05:06.9522005"
+      },
+      "journal_created": "2026-12-15 18:05:06.9522005",
+      "recovered_created": "2026-12-15 18:05:06.9522005",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-21 15:10:00.0000000 is 481.1d earlier than $FN born 2026-12-15 18:05:06.9522005",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:46:04.2570503",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-21 15:10:00.0000000 is 481.1d before the journal FileCreate at 2026-12-15 18:05:06.9522005",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 10 earlier-allocated MFT entries (e.g. #107 born 2026-12-12 11:28:10.3316175)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:05:06.9522005",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "product_x_bom.xlsx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:46:04.2570503",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "product_x_bom.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 118,
+      "sequence": 1,
+      "path": ".\\Archive\\product_x_render.png",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-08-22 16:20:00.0000000",
+        "modified": "2025-08-22 16:20:00.0000000",
+        "mft_changed": "2026-12-15 18:50:11.5829365",
+        "accessed": "2025-08-22 16:20:00.0000000"
+      },
+      "fn": {
+        "created": "2025-08-22 16:20:00.0000000",
+        "modified": "2025-08-22 16:20:00.0000000",
+        "mft_changed": "2026-12-15 18:50:11.5829365",
+        "accessed": "2025-08-22 16:20:00.0000000"
+      },
+      "journal_created": "2026-12-15 18:05:47.7484246",
+      "recovered_created": "2026-12-15 18:05:47.7484246",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:47:11.8280257",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-22 16:20:00.0000000 is 480.1d before the journal FileCreate at 2026-12-15 18:05:47.7484246",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 10 earlier-allocated MFT entries (e.g. #108 born 2026-12-12 14:17:13.9141122)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:05:47.7484246",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "product_x_render.png"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:47:11.8280257",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "product_x_render.png"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:50:11.5829365",
+          "reasons": "RenameOldName|RenameNewName|Close",
+          "names": [
+            "product_x_render.png"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 119,
+      "sequence": 1,
+      "path": ".\\Design\\supplier_pricing.xlsx",
+      "size": 160000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN",
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-09-10 10:00:00.0000000",
+        "modified": "2025-09-10 10:00:00.0000000",
+        "mft_changed": "2026-12-15 18:49:00.6142561",
+        "accessed": "2025-09-10 10:00:00.0000000"
+      },
+      "fn": {
+        "created": "2026-12-15 18:06:10.6644201",
+        "modified": "2026-12-15 18:06:10.6644201",
+        "mft_changed": "2026-12-15 18:06:10.6644201",
+        "accessed": "2026-12-15 18:06:10.6644201"
+      },
+      "journal_created": "2026-12-15 18:06:10.6644201",
+      "recovered_created": "2026-12-15 18:06:10.6644201",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-10 10:00:00.0000000 is 461.3d earlier than $FN born 2026-12-15 18:06:10.6644201",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:49:00.6142561",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-10 10:00:00.0000000 is 461.3d before the journal FileCreate at 2026-12-15 18:06:10.6644201",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 8 earlier-allocated MFT entries (e.g. #109 born 2026-12-13 11:47:00.2804967)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:06:10.6644201",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "supplier_pricing.xlsx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:49:00.6142561",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "supplier_pricing.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 120,
+      "sequence": 1,
+      "path": ".\\Design\\product_y_concept.pdf",
+      "size": 600000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN",
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-09-11 12:30:00.0000000",
+        "modified": "2025-09-11 12:30:00.0000000",
+        "mft_changed": "2026-12-15 18:50:21.6746089",
+        "accessed": "2025-09-11 12:30:00.0000000"
+      },
+      "fn": {
+        "created": "2026-12-15 18:06:43.9290494",
+        "modified": "2026-12-15 18:06:43.9290494",
+        "mft_changed": "2026-12-15 18:06:43.9290494",
+        "accessed": "2026-12-15 18:06:43.9290494"
+      },
+      "journal_created": "2026-12-15 18:06:43.9290494",
+      "recovered_created": "2026-12-15 18:06:43.9290494",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-11 12:30:00.0000000 is 460.2d earlier than $FN born 2026-12-15 18:06:43.9290494",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:50:21.6746089",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-11 12:30:00.0000000 is 460.2d before the journal FileCreate at 2026-12-15 18:06:43.9290494",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 8 earlier-allocated MFT entries (e.g. #110 born 2026-12-13 14:40:27.9412269)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:06:43.9290494",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "product_y_concept.pdf"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:50:21.6746089",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "product_y_concept.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 121,
+      "sequence": 1,
+      "path": ".\\Handover\\product_y_spec.docx",
+      "size": 160000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-09-12 14:15:00.0000000",
+        "modified": "2025-09-12 14:15:00.0000000",
+        "mft_changed": "2026-12-15 18:54:27.9395066",
+        "accessed": "2025-09-12 14:15:00.0000000"
+      },
+      "fn": {
+        "created": "2025-09-12 14:15:00.0000000",
+        "modified": "2025-09-12 14:15:00.0000000",
+        "mft_changed": "2026-12-15 18:54:27.9395066",
+        "accessed": "2025-09-12 14:15:00.0000000"
+      },
+      "journal_created": "2026-12-15 18:07:27.9521812",
+      "recovered_created": "2026-12-15 18:07:27.9521812",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:51:27.2174747",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-12 14:15:00.0000000 is 459.2d before the journal FileCreate at 2026-12-15 18:07:27.9521812",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 8 earlier-allocated MFT entries (e.g. #111 born 2026-12-14 11:15:49.4053382)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:07:27.9521812",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "product_y_spec.docx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:51:27.2174747",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "product_y_spec.docx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:54:27.9395066",
+          "reasons": "RenameOldName|RenameNewName|Close",
+          "names": [
+            "product_y_spec.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 122,
+      "sequence": 1,
+      "path": ".\\Finance\\pricing_model_2027.xlsx",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN",
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-09-15 09:05:00.0000000",
+        "modified": "2025-09-15 09:05:00.0000000",
+        "mft_changed": "2026-12-15 18:53:07.8906913",
+        "accessed": "2025-09-15 09:05:00.0000000"
+      },
+      "fn": {
+        "created": "2026-12-15 18:08:30.2288443",
+        "modified": "2026-12-15 18:08:30.2288443",
+        "mft_changed": "2026-12-15 18:08:30.2288443",
+        "accessed": "2026-12-15 18:08:30.2288443"
+      },
+      "journal_created": "2026-12-15 18:08:30.2288443",
+      "recovered_created": "2026-12-15 18:08:30.2288443",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-15 09:05:00.0000000 is 456.4d earlier than $FN born 2026-12-15 18:08:30.2288443",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:53:07.8906913",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-15 09:05:00.0000000 is 456.4d before the journal FileCreate at 2026-12-15 18:08:30.2288443",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 7 earlier-allocated MFT entries (e.g. #112 born 2026-12-14 12:53:47.4612492)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:08:30.2288443",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "pricing_model_2027.xlsx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:53:07.8906913",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "pricing_model_2027.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 123,
+      "sequence": 1,
+      "path": ".\\Finance\\client_list_full.xlsx",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN",
+        "uSecZeros"
+      ],
+      "si": {
+        "created": "2025-09-16 13:40:00.0000000",
+        "modified": "2025-09-16 13:40:00.0000000",
+        "mft_changed": "2026-12-15 18:55:02.7897647",
+        "accessed": "2025-09-16 13:40:00.0000000"
+      },
+      "fn": {
+        "created": "2026-12-15 18:08:50.9489954",
+        "modified": "2026-12-15 18:08:50.9489954",
+        "mft_changed": "2026-12-15 18:08:50.9489954",
+        "accessed": "2026-12-15 18:08:50.9489954"
+      },
+      "journal_created": "2026-12-15 18:08:50.9489954",
+      "recovered_created": "2026-12-15 18:08:50.9489954",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-16 13:40:00.0000000 is 455.2d earlier than $FN born 2026-12-15 18:08:50.9489954",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C2",
+          "name": "Zero sub-seconds",
+          "severity": "weak",
+          "detail": "$SI Born and Modified has .0000000 sub-seconds",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:55:02.7897647",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-16 13:40:00.0000000 is 455.2d before the journal FileCreate at 2026-12-15 18:08:50.9489954",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 7 earlier-allocated MFT entries (e.g. #114 born 2026-12-15 18:02:32.0868483)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:08:50.9489954",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "client_list_full.xlsx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:55:02.7897647",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "client_list_full.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 124,
+      "sequence": 1,
+      "path": ".\\Design\\Drawings\\assembly_jig.dwg",
+      "size": 160000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN"
+      ],
+      "si": {
+        "created": "2025-10-01 10:11:12.4003725",
+        "modified": "2025-10-01 10:11:12.4003725",
+        "mft_changed": "2025-10-01 10:11:12.4003725",
+        "accessed": "2025-10-01 10:11:12.4003725"
+      },
+      "fn": {
+        "created": "2026-12-15 18:09:58.4689562",
+        "modified": "2026-12-15 18:09:58.4689562",
+        "mft_changed": "2026-12-15 18:09:58.4689562",
+        "accessed": "2026-12-15 18:09:58.4689562"
+      },
+      "journal_created": "2026-12-15 18:09:58.4689562",
+      "recovered_created": "2026-12-15 18:09:58.4689562",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-10-01 10:11:12.4003725 is 440.3d earlier than $FN born 2026-12-15 18:09:58.4689562",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:55:47.5340971",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-10-01 10:11:12.4003725 is 440.3d before the journal FileCreate at 2026-12-15 18:09:58.4689562",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 8 earlier-allocated MFT entries (e.g. #114 born 2026-12-15 18:02:32.0868483)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:09:58.4689562",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "assembly_jig.dwg"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:55:47.5340971",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "assembly_jig.dwg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 125,
+      "sequence": 1,
+      "path": ".\\Design\\tooling_notes.docx",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN"
+      ],
+      "si": {
+        "created": "2025-10-02 11:22:33.1612273",
+        "modified": "2025-10-02 11:22:33.1612273",
+        "mft_changed": "2025-10-02 11:22:33.1612273",
+        "accessed": "2025-10-02 11:22:33.1612273"
+      },
+      "fn": {
+        "created": "2026-12-15 18:10:45.3600859",
+        "modified": "2026-12-15 18:10:45.3600859",
+        "mft_changed": "2026-12-15 18:10:45.3600859",
+        "accessed": "2026-12-15 18:10:45.3600859"
+      },
+      "journal_created": "2026-12-15 18:10:45.3600859",
+      "recovered_created": "2026-12-15 18:10:45.3600859",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-10-02 11:22:33.1612273 is 439.3d earlier than $FN born 2026-12-15 18:10:45.3600859",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:57:08.2444757",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-10-02 11:22:33.1612273 is 439.3d before the journal FileCreate at 2026-12-15 18:10:45.3600859",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 8 earlier-allocated MFT entries (e.g. #115 born 2026-12-15 18:03:11.9170829)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:10:45.3600859",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "tooling_notes.docx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:57:08.2444757",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "tooling_notes.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 126,
+      "sequence": 1,
+      "path": ".\\Archive\\patent_draft.docx",
+      "size": 600000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2025-10-03 12:33:44.2690360",
+        "modified": "2025-10-03 12:33:44.2690360",
+        "mft_changed": "2026-12-15 19:01:20.6958480",
+        "accessed": "2025-10-03 12:33:44.2690360"
+      },
+      "fn": {
+        "created": "2025-10-03 12:33:44.2690360",
+        "modified": "2025-10-03 12:33:44.2690360",
+        "mft_changed": "2026-12-15 19:01:20.6958480",
+        "accessed": "2025-10-03 12:33:44.2690360"
+      },
+      "journal_created": "2026-12-15 18:11:54.7253751",
+      "recovered_created": "2026-12-15 18:11:54.7253751",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:58:20.3299115",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-10-03 12:33:44.2690360 is 438.2d before the journal FileCreate at 2026-12-15 18:11:54.7253751",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 8 earlier-allocated MFT entries (e.g. #116 born 2026-12-15 18:03:59.9937489)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:11:54.7253751",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "patent_draft.docx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:58:20.3299115",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "patent_draft.docx"
+          ]
+        },
+        {
+          "start": "2026-12-15 19:01:20.6958480",
+          "reasons": "RenameOldName|RenameNewName|Close",
+          "names": [
+            "patent_draft.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 127,
+      "sequence": 1,
+      "path": ".\\Finance\\bonus_plan_2027.xlsx",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN"
+      ],
+      "si": {
+        "created": "2025-10-06 09:44:55.2412774",
+        "modified": "2025-10-06 09:44:55.2412774",
+        "mft_changed": "2025-10-06 09:44:55.2412774",
+        "accessed": "2025-10-06 09:44:55.2412774"
+      },
+      "fn": {
+        "created": "2026-12-15 18:12:48.6777649",
+        "modified": "2026-12-15 18:12:48.6777649",
+        "mft_changed": "2026-12-15 18:12:48.6777649",
+        "accessed": "2026-12-15 18:12:48.6777649"
+      },
+      "journal_created": "2026-12-15 18:12:48.6777649",
+      "recovered_created": "2026-12-15 18:12:48.6777649",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-10-06 09:44:55.2412774 is 435.4d earlier than $FN born 2026-12-15 18:12:48.6777649",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 18:59:25.6067272",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-10-06 09:44:55.2412774 is 435.4d before the journal FileCreate at 2026-12-15 18:12:48.6777649",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 7 earlier-allocated MFT entries (e.g. #117 born 2026-12-15 18:05:06.9522005)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:12:48.6777649",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "bonus_plan_2027.xlsx"
+          ]
+        },
+        {
+          "start": "2026-12-15 18:59:25.6067272",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "bonus_plan_2027.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 128,
+      "sequence": 1,
+      "path": ".\\Finance\\board_minutes_dec.docx",
+      "size": 160000,
+      "verdict": "Timestomped",
+      "score": 100,
+      "checks_fired": [
+        "C1",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": true,
+      "baseline_flags": [
+        "SI<FN"
+      ],
+      "si": {
+        "created": "2025-10-07 15:55:06.6668096",
+        "modified": "2025-10-07 15:55:06.6668096",
+        "mft_changed": "2025-10-07 15:55:06.6668096",
+        "accessed": "2025-10-07 15:55:06.6668096"
+      },
+      "fn": {
+        "created": "2026-12-15 18:13:49.6951537",
+        "modified": "2026-12-15 18:13:49.6951537",
+        "mft_changed": "2026-12-15 18:13:49.6951537",
+        "accessed": "2026-12-15 18:13:49.6951537"
+      },
+      "journal_created": "2026-12-15 18:13:49.6951537",
+      "recovered_created": "2026-12-15 18:13:49.6951537",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C1",
+          "name": "SI<FN (born)",
+          "severity": "strong",
+          "detail": "$SI born 2025-10-07 15:55:06.6668096 is 434.1d earlier than $FN born 2026-12-15 18:13:49.6951537",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C3",
+          "name": "Journal BasicInfoChange",
+          "severity": "weak",
+          "detail": "1 journal session(s) changed only basic info (timestamps/attributes) with no data written: 2026-12-15 19:00:34.8797529",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-10-07 15:55:06.6668096 is 434.1d before the journal FileCreate at 2026-12-15 18:13:49.6951537",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 7 earlier-allocated MFT entries (e.g. #119 born 2026-12-15 18:06:10.6644201)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:13:49.6951537",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "board_minutes_dec.docx"
+          ]
+        },
+        {
+          "start": "2026-12-15 19:00:34.8797529",
+          "reasons": "BasicInfoChange|Close",
+          "names": [
+            "board_minutes_dec.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 129,
+      "sequence": 1,
+      "path": ".\\Design\\product_z_roadmap.pptx",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 85,
+      "checks_fired": [
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2025-08-28 09:17:23.7980228",
+        "modified": "2025-08-28 09:17:23.7980228",
+        "mft_changed": "2025-08-28 09:17:23.7980228",
+        "accessed": "2025-08-28 09:17:23.7980228"
+      },
+      "fn": {
+        "created": "2025-08-28 09:17:23.7980228",
+        "modified": "2025-08-28 09:17:23.7980228",
+        "mft_changed": "2025-08-28 09:17:23.7980228",
+        "accessed": "2025-08-28 09:17:23.7980228"
+      },
+      "journal_created": "2026-12-15 18:14:51.0920811",
+      "recovered_created": "2026-12-15 18:14:51.0920811",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-28 09:17:23.7980228 is 474.4d before the journal FileCreate at 2026-12-15 18:14:51.0920811",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 10 earlier-allocated MFT entries (e.g. #119 born 2026-12-15 18:06:10.6644201)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:14:51.0920811",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "product_z_roadmap.pptx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 130,
+      "sequence": 1,
+      "path": ".\\Design\\Drawings\\mould_design.dwg",
+      "size": 600000,
+      "verdict": "Timestomped",
+      "score": 85,
+      "checks_fired": [
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2025-08-29 14:48:51.0230336",
+        "modified": "2025-08-29 14:48:51.0230336",
+        "mft_changed": "2025-08-29 14:48:51.0230336",
+        "accessed": "2025-08-29 14:48:51.0230336"
+      },
+      "fn": {
+        "created": "2025-08-29 14:48:51.0230336",
+        "modified": "2025-08-29 14:48:51.0230336",
+        "mft_changed": "2025-08-29 14:48:51.0230336",
+        "accessed": "2025-08-29 14:48:51.0230336"
+      },
+      "journal_created": "2026-12-15 18:15:36.0637320",
+      "recovered_created": "2026-12-15 18:15:36.0637320",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-08-29 14:48:51.0230336 is 473.1d before the journal FileCreate at 2026-12-15 18:15:36.0637320",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 9 earlier-allocated MFT entries (e.g. #120 born 2026-12-15 18:06:43.9290494)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:15:36.0637320",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "mould_design.dwg"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 131,
+      "sequence": 1,
+      "path": ".\\Finance\\salary_bands_2027.xlsx",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 85,
+      "checks_fired": [
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2025-09-04 16:03:19.2058483",
+        "modified": "2025-09-04 16:03:19.2058483",
+        "mft_changed": "2025-09-04 16:03:19.2058483",
+        "accessed": "2025-09-04 16:03:19.2058483"
+      },
+      "fn": {
+        "created": "2025-09-04 16:03:19.2058483",
+        "modified": "2025-09-04 16:03:19.2058483",
+        "mft_changed": "2025-09-04 16:03:19.2058483",
+        "accessed": "2025-09-04 16:03:19.2058483"
+      },
+      "journal_created": "2026-12-15 18:15:59.6970861",
+      "recovered_created": "2026-12-15 18:15:59.6970861",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-04 16:03:19.2058483 is 467.1d before the journal FileCreate at 2026-12-15 18:15:59.6970861",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 8 earlier-allocated MFT entries (e.g. #121 born 2025-09-12 14:15:00.0000000)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:15:59.6970861",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "salary_bands_2027.xlsx"
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 132,
+      "sequence": 1,
+      "path": ".\\Handover\\design_review_notes.docx",
+      "size": 40000,
+      "verdict": "Timestomped",
+      "score": 85,
+      "checks_fired": [
+        "C4",
+        "C5"
+      ],
+      "baseline_flagged": false,
+      "baseline_flags": [],
+      "si": {
+        "created": "2025-09-05 11:39:07.9113951",
+        "modified": "2025-09-05 11:39:07.9113951",
+        "mft_changed": "2025-09-05 11:39:07.9113951",
+        "accessed": "2025-09-05 11:39:07.9113951"
+      },
+      "fn": {
+        "created": "2025-09-05 11:39:07.9113951",
+        "modified": "2025-09-05 11:39:07.9113951",
+        "mft_changed": "2025-09-05 11:39:07.9113951",
+        "accessed": "2025-09-05 11:39:07.9113951"
+      },
+      "journal_created": "2026-12-15 18:16:43.4607716",
+      "recovered_created": "2026-12-15 18:16:43.4607716",
+      "recovered_source": "USN journal FileCreate",
+      "findings": [
+        {
+          "check": "C4",
+          "name": "Journal creation mismatch",
+          "severity": "strong",
+          "detail": "$SI born 2025-09-05 11:39:07.9113951 is 466.3d before the journal FileCreate at 2026-12-15 18:16:43.4607716",
+          "explained": false,
+          "explanation": ""
+        },
+        {
+          "check": "C5",
+          "name": "MFT entry order",
+          "severity": "weak",
+          "detail": "claimed birth is older than the $FN birth of 7 earlier-allocated MFT entries (e.g. #122 born 2026-12-15 18:08:30.2288443)",
+          "explained": false,
+          "explanation": ""
+        }
+      ],
+      "journal_sessions": [
+        {
+          "start": "2026-12-15 18:16:43.4607716",
+          "reasons": "DataExtend|FileCreate|BasicInfoChange|Close",
+          "names": [
+            "design_review_notes.docx"
+          ]
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "matched_files": 58,
+    "unmatched_truth": [],
+    "recovery": {
+      "correct": 20,
+      "total": 20
+    },
+    "detectors": [
+      {
+        "name": "MFTECmd flags (baseline: C1+C2)",
+        "per_method": {
+          "M1": {
+            "detected": 5,
+            "total": 5
+          },
+          "M2": {
+            "detected": 5,
+            "total": 5
+          },
+          "M3": {
+            "detected": 4,
+            "total": 5
+          },
+          "M4": {
+            "detected": 0,
+            "total": 5
+          }
+        },
+        "false_positives_normal": {
+          "flagged": 0,
+          "total": 28
+        },
+        "false_positives_edge": {
+          "flagged": 5,
+          "total": 10
+        },
+        "recall": 0.7,
+        "precision": 0.737,
+        "f1": 0.718,
+        "fp_rate": 0.132,
+        "benign_marked_suspicious": 0
+      },
+      {
+        "name": "Combined C1-C5 (full journal)",
+        "per_method": {
+          "M1": {
+            "detected": 5,
+            "total": 5
+          },
+          "M2": {
+            "detected": 5,
+            "total": 5
+          },
+          "M3": {
+            "detected": 5,
+            "total": 5
+          },
+          "M4": {
+            "detected": 5,
+            "total": 5
+          }
+        },
+        "false_positives_normal": {
+          "flagged": 0,
+          "total": 28
+        },
+        "false_positives_edge": {
+          "flagged": 0,
+          "total": 10
+        },
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "fp_rate": 0.0,
+        "benign_marked_suspicious": 1
+      },
+      {
+        "name": "Combined (journal partly rolled over)",
+        "per_method": {
+          "M1": {
+            "detected": 5,
+            "total": 5
+          },
+          "M2": {
+            "detected": 5,
+            "total": 5
+          },
+          "M3": {
+            "detected": 5,
+            "total": 5
+          },
+          "M4": {
+            "detected": 0,
+            "total": 5
+          }
+        },
+        "false_positives_normal": {
+          "flagged": 0,
+          "total": 28
+        },
+        "false_positives_edge": {
+          "flagged": 0,
+          "total": 10
+        },
+        "recall": 0.75,
+        "precision": 1.0,
+        "f1": 0.857,
+        "fp_rate": 0.0,
+        "benign_marked_suspicious": 6
+      },
+      {
+        "name": "MFT-only C1,C2,C5 (no journal)",
+        "per_method": {
+          "M1": {
+            "detected": 5,
+            "total": 5
+          },
+          "M2": {
+            "detected": 5,
+            "total": 5
+          },
+          "M3": {
+            "detected": 4,
+            "total": 5
+          },
+          "M4": {
+            "detected": 0,
+            "total": 5
+          }
+        },
+        "false_positives_normal": {
+          "flagged": 0,
+          "total": 28
+        },
+        "false_positives_edge": {
+          "flagged": 0,
+          "total": 10
+        },
+        "recall": 0.7,
+        "precision": 1.0,
+        "f1": 0.824,
+        "fp_rate": 0.0,
+        "benign_marked_suspicious": 6
+      }
+    ]
+  }
+}

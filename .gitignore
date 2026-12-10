@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# The raw image is 48 MiB; the compressed copy is committed instead.
+evidence/EVIDENCE_USB.img
+*.img
+!evidence/*.img.gz
