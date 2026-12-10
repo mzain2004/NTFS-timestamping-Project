@@ -42,7 +42,8 @@ See [`docs/CASE_FINDINGS.md`](docs/CASE_FINDINGS.md) and the sample report in [`
 
 More screenshots (evidence build, tests, single-file inspection, tunnelling, MFT-only mode, report
 evaluation) are in [`docs/screenshots/`](docs/screenshots/). The project proposal is
-[`docs/Project_Proposal.pdf`](docs/Project_Proposal.pdf).
+[`docs/Project_Proposal.pdf`](docs/Project_Proposal.pdf) and the presentation is
+[`docs/NTFS_Timestomping_Project_Slides.pptx`](docs/NTFS_Timestomping_Project_Slides.pptx).
 
 ## Quick start (Linux, macOS or Windows; Python 3.9+, no packages needed)
 
